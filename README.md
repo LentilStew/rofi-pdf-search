@@ -1,5 +1,6 @@
 
-### System Dependencies
+### System Dependencies![output](https://github.com/user-attachments/assets/df76f654-df90-443b-b399-180944ae772c)
+
 You will need to install the following tools using your system's package manager.
 -   **Rofi**: For the interactive menus.
 -   **Recoll**: For the full-text search index. Make sure you have indexed your files first! <- This one is needed only for `wsearch.py` and `search.py`
